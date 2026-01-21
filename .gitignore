@@ -1,0 +1,12 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.crash.log
+
+# Terraform lock file stays!
+!.terraform.lock.hcl
+
+# OS / Editor
+.DS_Store
+Thumbs.db
